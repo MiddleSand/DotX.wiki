@@ -10,10 +10,10 @@ package dotarch.api;
 import co.dotarch.x.DotPlugin;
 import co.dotarch.x.data.DotPlayer;
 
-public class DotX extends DotPlugin
+public class DotExample extends DotPlugin
 {
 
-    private static DotX theInstance;
+    private static DotExample theInstance;
     
     // Use this to setup your key namespace.
     public static final String PLUGIN_KEY_PREFIX = "yourplugin.";
@@ -86,7 +86,7 @@ public class DotX extends DotPlugin
      * 
      * @return Your plugin instance
      */
-    public static DotX instance()
+    public static DotExample instance()
     {
         return self;
     }

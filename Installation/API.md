@@ -21,4 +21,4 @@ compileOnly 'co.dotarch.paper:x:<!-- Latest version number -->' // The full Spig
 ```
 > Note: I haven't tried using this with Gradle, if this is wrong please PR the correct usage. Sorry - I don't really use gradle XD
 
-Hello World
+Check out the [example plugin](../Usage/ExamplePlugin.md) for next steps, or look at the getting started guide.
