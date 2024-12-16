@@ -1,11 +1,8 @@
-# Usage
-
-## Hello World
+# Example of a DotX-enabled plugin
 DotX provides a **DotPlugin** class. This class lets you use the full featureset of DotX with significantly reduced boilerplate code.
-
 ### ExamplePlugin.java
 ```java
-package dotarch.api;
+package com.example.dotX;
 
 import co.dotarch.x.DotPlugin;
 import co.dotarch.x.data.DotPlayer;
@@ -107,5 +104,4 @@ public class DotExample extends DotPlugin
         player.writeTransient(EXAMPLE_TRANSIENT_PROPERTY_KEY, String.valueOf(DEFAULT_TRANSIENT_PROPERTY));
     }
 }
-
 ```
